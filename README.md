@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 
   - ⚡ Fun fact: I speak English and Japanese.<br/>
 
-  - 📽️ Quantum Decision Crawler running on DGX Spark GB10: https://youtu.be/3Bhc13fEJW4
+  - 📽️ Quantum Decision Crawler running on DGX Spark GB10: https://youtu.be/3Bhc13fEJW4 (New! 12/15/2026)<br/>
 
   - 📽️ Latest LLM Crawler Demo using NVIDIA NIM - Llama 3.1 405b: https://youtu.be/L14FAldvqIk<br/>
 
